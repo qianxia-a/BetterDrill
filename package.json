@@ -1,0 +1,43 @@
+{
+  "name": "betterdrill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BetterDrill 文本练习软件",
+  "author": "qianxia-a",
+  "license": "MIT",
+  "homepage": "https://github.com/qianxia-a/BetterDrill#readme",
+  "repository": { "type": "git", "url": "https://github.com/qianxia-a/BetterDrill.git" },
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "assets": "node scripts/create-icon.mjs",
+    "setup-desktop": "install-electron",
+    "build": "npm run assets && tsc --noEmit && vite build",
+    "desktop": "electron .",
+    "package": "npm run build && electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "typescript": "5.9.3",
+    "sharp": "0.34.5",
+    "vite": "7.3.1",
+    "vite-plugin-singlefile": "2.3.0"
+  },
+  "build": {
+    "appId": "app.shiti.practice",
+    "productName": "BetterDrill",
+    "electronDist": "node_modules/electron/dist",
+    "copyright": "Copyright 2026 qianxia-a",
+    "directories": { "output": "release" },
+    "files": ["dist/**/*", "electron/**/*", "shared/**/*", "package.json"],
+    "win": {
+      "target": ["portable"],
+      "icon": "build/icon.ico",
+      "signExecutable": false,
+      "artifactName": "${productName}-${version}-Windows.${ext}"
+    },
+    "portable": { "requestExecutionLevel": "user" },
+    "electronLanguages": ["zh-CN", "en-US"]
+  }
+}

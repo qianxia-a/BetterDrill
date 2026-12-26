@@ -1,0 +1,11 @@
+[
+  { "id": "openai", "name": "OpenAI", "region": "海外", "baseUrl": "https://api.openai.com/v1", "modelHint": "获取账号可用模型，或填写模型 ID", "docs": "https://platform.openai.com/docs/api-reference/chat", "keys": "https://platform.openai.com/api-keys" },
+  { "id": "gemini", "name": "Google Gemini", "region": "海外", "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai", "modelHint": "填写 Gemini 模型 ID", "docs": "https://ai.google.dev/gemini-api/docs/openai", "keys": "https://aistudio.google.com/apikey" },
+  { "id": "deepseek", "name": "DeepSeek", "region": "国内", "baseUrl": "https://api.deepseek.com/v1", "modelHint": "例如 deepseek-chat", "docs": "https://api-docs.deepseek.com/", "keys": "https://platform.deepseek.com/api_keys" },
+  { "id": "qwen", "name": "通义千问 / 阿里云百炼", "region": "国内", "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1", "modelHint": "例如 qwen-plus，地址与密钥所属地域一致", "docs": "https://help.aliyun.com/zh/model-studio/compatibility-of-openai-with-dashscope", "keys": "https://bailian.console.aliyun.com/" },
+  { "id": "zhipu", "name": "智谱 GLM", "region": "国内", "baseUrl": "https://open.bigmodel.cn/api/paas/v4", "modelHint": "填写智谱平台中的模型 ID", "docs": "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction", "keys": "https://bigmodel.cn/usercenter/proj-mgmt/apikeys" },
+  { "id": "moonshot", "name": "月之暗面 Kimi", "region": "国内", "baseUrl": "https://api.moonshot.cn/v1", "modelHint": "填写 Kimi 开放平台中的模型 ID", "docs": "https://platform.moonshot.cn/docs/guide/start-using-kimi-api", "keys": "https://platform.moonshot.cn/console/api-keys" },
+  { "id": "siliconflow", "name": "硅基流动", "region": "国内", "baseUrl": "https://api.siliconflow.cn/v1", "modelHint": "填写完整模型 ID，包含机构前缀", "docs": "https://docs.siliconflow.cn/cn/api-reference/chat-completions/chat-completions", "keys": "https://cloud.siliconflow.cn/account/ak" },
+  { "id": "volcengine", "name": "火山方舟 / 豆包", "region": "国内", "baseUrl": "https://ark.cn-beijing.volces.com/api/v3", "modelHint": "填写模型 ID 或推理接入点 ID", "docs": "https://www.volcengine.com/docs/82379/1330310", "keys": "https://console.volcengine.com/ark/region:ark+cn-beijing/apiKey" },
+  { "id": "custom", "name": "自定义 / 本机服务", "region": "其他", "baseUrl": "", "modelHint": "填写服务提供的模型 ID", "docs": "", "keys": "" }
+]

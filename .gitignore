@@ -1,0 +1,11 @@
+node_modules/
+dist/
+release/
+*.log
+PROJECT.md
+docs/AI判分与解析方案.md
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
