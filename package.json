@@ -1,5 +1,6 @@
 {
   "name": "betterdrill",
+  "productName": "BetterDrill",
   "version": "1.0.0",
   "private": true,
   "description": "BetterDrill 文本练习软件",
@@ -26,7 +27,6 @@
   },
   "build": {
     "appId": "app.shiti.practice",
-    "productName": "BetterDrill",
     "electronDist": "node_modules/electron/dist",
     "copyright": "Copyright 2026 qianxia-a",
     "directories": { "output": "release" },

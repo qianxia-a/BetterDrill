@@ -3,10 +3,10 @@ const path = require('node:path');
 const { createSettingsStore } = require('./ai-settings.cjs');
 const { createAiService } = require('./ai-service.cjs');
 const providers = require('../shared/providers.json');
-const { build: product } = require('../package.json');
+const { productName } = require('../package.json');
 
 app.setPath('userData', path.join(app.getPath('appData'), '拾题'));
-app.setName(product.productName);
+app.setName(productName);
 const hasLock = app.requestSingleInstanceLock();
 let mainWindow;
 
@@ -46,7 +46,7 @@ else {
     ]));
     session.defaultSession.setPermissionRequestHandler((_webContents, _permission, callback) => callback(false));
     mainWindow = new BrowserWindow({
-      title: product.productName,
+      title: productName,
       autoHideMenuBar: true,
       width: 1380,
       height: 960,

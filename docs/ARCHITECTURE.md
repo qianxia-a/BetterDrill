@@ -37,7 +37,7 @@ BetterDrill 使用 TypeScript、Vite 与 Electron。浏览器和桌面共用练�
 
 ## 名称与版本
 
-`package.json` 的 `build.productName` 定义 `BetterDrill`，`version` 定义版本。桌面窗口、帮助页和打包文件名读取对应字段。`index.html` 提供网页加载前的标题，启动后由前端名称模块同步。
+`package.json` 顶层的 `productName` 定义 `BetterDrill`，`version` 定义版本。桌面窗口、帮助页和打包文件名读取对应字段。顶层字段随桌面包保留，供打包后的应用读取。`index.html` 提供网页加载前的标题，启动后由前端名称模块同步。
 
 ## 构建
 
